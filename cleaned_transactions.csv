@@ -1,0 +1,3 @@
+customer_id,customer_name,amount,status
+C101,Alice,500,Success
+C103,Charlie,250,Success
